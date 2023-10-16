@@ -12,9 +12,9 @@ Pour installer les dépendances du projet en fonction de *requirements.txt*, ex�
 
 ### Modifier les dépendances
 
-Si au cours de l'ajour d'une feature, il est nécessaire d'ajouter une dépendance au projet, alors celle-ci doit se retrouver dans *requirements.txt*.
+Si au cours de l'ajout d'une feature, il est nécessaire d'ajouter une dépendance au projet, alors celle-ci doit se retrouver dans *requirements.txt*.
 
-Pour ce faire, exécutez python `-m pip freeze > requirements.txt`.
+Pour ce faire, exécutez python `python -m pip freeze > requirements.txt`.
 
-La première partie de la commande (`-m pip freeze`) génère la liste des dépendances. le chevron **>** indique ensuite où cette liste doit être copiée.
+La première partie de la commande (`python -m pip freeze`) génère la liste des dépendances. le chevron **>** indique ensuite où cette liste doit être copiée.
 
