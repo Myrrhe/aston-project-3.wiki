@@ -1,6 +1,10 @@
 # Les traductions
 
-Les chaînes de caractères contenues dans le projet peuvent être traduites en différentes langues grâce au module **gettext**. Pour ce faire, il est nécessaire d'ajouter un marqueur de traduction pour chaque chaînes.
+Les chaînes de caractères contenues dans le projet peuvent être traduites en différentes langues grâce au module **gettext**.
+
+Pensez à installer **gettext** pour pouvoir l'utiliser (pour Windows, vous pouvez le télécharger depuis _https://mlocati.github.io/articles/gettext-iconv-windows.html_).
+
+Pour l'utiliser ensuite, il est nécessaire d'ajouter un marqueur de traduction pour chaque chaînes.
 
 ## gettext
 
