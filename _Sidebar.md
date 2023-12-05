@@ -12,3 +12,8 @@ python manage.py makemessages -a
 ```
 python manage.py compilemessages
 ```
+
+**Mettre à jour le fichier des dépendances**
+```
+python -m pip freeze > requirements.txt
+```
