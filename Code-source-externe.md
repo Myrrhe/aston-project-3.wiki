@@ -6,7 +6,7 @@ Si vous incluez une balise **script** pointant vers une source externe, assurez-
 
 * La balise possède un attribut **crossorigin** dont la valeur est à **anonymous**
 
-* La balise possède un attribut integrity dont la valeur est le hash de l'intégrité du script
+* La balise possède un attribut **integrity** dont la valeur est le **hash de l'intégrité du script**
 
 Le hash de l'intégrité du script peut-être généré [ici](https://www.srihash.org/).
 
