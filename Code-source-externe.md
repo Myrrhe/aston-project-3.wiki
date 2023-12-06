@@ -17,3 +17,5 @@ La balise script correctement implémentée doit donc avoir le format suivant :
 ```
 
 Toutes ces précautions servent à éviter les failles de sécurité. Si elles ne sont pas respectées, une alerte gérée par **CodeQL** sera déclenchée lorsque vous pousserez votre code sur Github.
+
+Référence : [https://codeql.github.com/codeql-query-help/javascript/js-functionality-from-untrusted-source/](https://codeql.github.com/codeql-query-help/javascript/js-functionality-from-untrusted-source/)
