@@ -17,3 +17,8 @@ python manage.py compilemessages
 ```
 python -m pip freeze > requirements.txt
 ```
+
+**Exécuter les tests unitaires**
+```
+coverage run manage.py test | coverage html
+```
