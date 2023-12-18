@@ -13,6 +13,11 @@ python manage.py makemessages -a
 python manage.py compilemessages
 ```
 
+**Installer les dépendances**
+```
+pip install -r requirements.txt
+```
+
 **Mettre à jour le fichier des dépendances**
 ```
 python -m pip freeze > requirements.txt
