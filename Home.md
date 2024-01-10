@@ -10,7 +10,13 @@ Ce projet est un projet scolaire ayant pour objet de valider le titre de Concept
 
 ### Frameworks et bibliothèques
 
-Le site est développé avec Django.
+Le site est développé avec :
+
+* Django 4.2.4
+
+### Langages
+
+Python 3.12.1
 
 ### Outils
 
@@ -18,4 +24,6 @@ Le site est développé avec Django.
 
 **Gestion de version :** Github
 
+**Gestion de packages :** Pip 23.2.1
 
+**Graphismes :** Gimp, Inkscape
