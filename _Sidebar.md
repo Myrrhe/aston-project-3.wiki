@@ -27,3 +27,8 @@ python -m pip freeze > requirements.txt
 ```
 coverage run manage.py test | coverage html
 ```
+
+**Déployer les fichiers statiques**
+```
+python manage.py collectstatic
+```
