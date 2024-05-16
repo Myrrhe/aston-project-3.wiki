@@ -1,4 +1,4 @@
-**Lancer le serveur avec le certificat SSL**
+**Lancer le serveur**
 ```
 python manage.py runserver
 ```
